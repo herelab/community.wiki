@@ -1,1 +1,1 @@
-Welcome to the community wiki!
+Welcome to the HereLab Community wiki!
